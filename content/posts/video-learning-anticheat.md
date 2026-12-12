@@ -1,14 +1,14 @@
 ---
-title: "视频学习防刷课机制设计与实现（ThinkPHP6）"
+title: "视频学习防刷课机制设计与实现"
 date: 2026-12-12
 draft: false
-tags: ["ThinkPHP", "Redis", "风控", "反作弊"]
+tags: ["php", "Redis", "风控", "反作弊"]
 categories: ["教程"]
 summary: "用服务端判定、签名防篡改、时间物理校验和互动校验四层防护，防止拖拽进度条或脚本刷心跳伪造学习时长。"
 ---
 
 > 目标：防止学员通过拖拽进度条、脚本刷心跳等方式伪造学习时长。
-> 技术栈：ThinkPHP 6 + MySQL + Redis + 前端 JS 心跳上报。
+> 技术栈：php + MySQL + Redis + 前端 JS 心跳上报。
 
 ---
 
